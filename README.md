@@ -3,8 +3,9 @@
 A collection of beginner-friendly Python projects built while learning and practicing Python.
 
 Projects
-#	Project	Concepts
-01	Expense Tracker	Functions, Loops, CSV, File Handling
+
+01	Expense Tracker
+    Concepts:  Functions, Loops, CSV, File Handling
 Tech Stack
 Python 3
 Git & GitHub
