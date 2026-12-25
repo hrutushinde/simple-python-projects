@@ -16,7 +16,7 @@ A simple Python program that generates random passwords based on the length ente
 ## How to Run
 
 ```bash
-python password_generator.py
+python password.py
 ```
 
 ## Sample Output
