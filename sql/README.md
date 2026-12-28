@@ -1,51 +1,31 @@
-# SQL Basics – Database Practice
+# SQL & SQLite – Database Practice
 
-## About This Project
-This project contains my SQL practice queries and notes as part of my journey to becoming an AI/ML Engineer.
-
-I am learning the fundamentals of relational databases and SQL using SQLite and Python.
+## About
+This project contains my SQL practice queries and exercises as part of my journey to becoming an AI/ML Engineer. I use SQLite and Python to learn database concepts and query writing.
 
 ## Topics Covered
-
-- Relational Databases
-- Tables, Rows and Columns
+- SQL Basics (SELECT, INSERT, UPDATE, DELETE)
+- WHERE, GROUP BY, HAVING and ORDER BY
+- Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)
 - Primary Keys and Foreign Keys
-- Database Schema
-- SQL Queries
-- WHERE and HAVING
-- GROUP BY and ORDER BY
-- Aggregate Functions
-- NULL Values
-- DISTINCT
-- LIKE, IN and BETWEEN
-- SQL Indexes
-- Subqueries
+- SQL Joins (INNER, LEFT, RIGHT, FULL OUTER, CROSS)
+- Subqueries and CTEs
+- Window Functions (RANK, DENSE_RANK, ROW_NUMBER)
+- Database Normalisation and ACID Properties
+- SQL Injection Prevention
 
-## Aggregate Functions
-
-| Function | Description |
-|---|---|
-| COUNT() | Counts records |
-| SUM() | Calculates total |
-| AVG() | Calculates average |
-| MIN() | Finds minimum value |
-| MAX() | Finds maximum value |
-
-## SQL Commands Practiced
-
-- SELECT
-- INSERT
-- UPDATE
-- DELETE
-- CREATE TABLE
-- DROP TABLE
+## Practical Exercises
+- Employee database and salary queries
+- Finding the second-highest salary
+- Creating students, courses and enrolments tables
+- Finding students without course enrolments
+- Finding top scorers in each course
 
 ## Tools & Technologies
-
 - SQL
 - SQLite
-- Python
-- SQLite3 Module
+- Python (sqlite3)
+- VS Code
 
 ## Project Structure
 
@@ -53,26 +33,20 @@ I am learning the fundamentals of relational databases and SQL using SQLite and 
 sql/
 │
 ├── sql_basics.sql
+├── joins_practice.sql
+├── run_sql.py
 └── README.md
 ```
 
 ## How to Run
 
-1. Install SQLite or use Python's built-in SQLite3 module.
-2. Open the `sql_basics.sql` file in an SQLite-compatible SQL editor.
-3. Execute the SQL queries.
-4. Observe and understand the results.
+Run the Python script:
 
-## Learning Goals
-
-- Understand relational database concepts.
-- Write SQL queries confidently.
-- Perform filtering, sorting and grouping.
-- Work with aggregate functions.
-- Prepare for SQL interviews.
-- Build a foundation for data science and machine learning.
+```bash
+python run_sql.py
+```
 
 ## Author
+**Hrutu**
 
-Hrutu
 Learning and building projects as part of my AI/ML Engineer journey.
